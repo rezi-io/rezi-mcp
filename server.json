@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.rezi-io/resume-mcp",
+  "title": "Rezi Resume MCP",
+  "description": "Free resume MCP server by Rezi: create and tailor resumes, and search jobs.",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.rezi.ai/rezi-docs/resume-mcp-server",
+  "repository": {
+    "url": "https://github.com/rezi-io/rezi-mcp",
+    "source": "github",
+    "id": "1206610141"
+  },
+  "icons": [
+    {
+      "src": "https://www.rezi.ai/media/site/rezi-icon-v2-192.png",
+      "mimeType": "image/png",
+      "sizes": ["192x192"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.rezi.ai/mcp"
+    }
+  ]
+}
